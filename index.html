@@ -5,10 +5,94 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <title>Portafolio Yazmin Silva</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body>
+<body class="bg-[#0B0F19]"> 
+    
     <!--Barra de navegación-->
+    <header class="fixed top-5 left-0 right-0 z-50 bg-[#1E2230] flex items-center justify-center rounded-full text-[#F8FAFC] font-['Poppins'] p-2 mx-auto mt-4 max-w-xl">
+        <nav class="flex gap-4">
+            <a href="#inicio">Inicio</a>
+            <a href="#experiencia">Experiencia</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+    <div class="relative w-full h-[80vh] flex items-start pt-54">
+        <img src="images/avatar2.png" alt="avatar" class="absolute right-0 top-0 pt-11 bottom-0 max-w-4xl h-auto object-cover opacity-80 z-10 mask-radial-from-25">
+        <div class="relative z-20 max-w-2xl mt-6 ml-4 pl-12 md:pl-24">
+            <h1 class="text-[#F8FAFC] font-['Poppins'] text-7xl font-semibold tracking-tight ">YAZMIN SILVA</h1>
+            <h3 class="text-[#FACC15] font-['Poppins'] text-md mt-4 md:text-xl tracking-wide">Desarrolladora Full Stack</h3>
+            <div class="flex items-center mt-6">
+                <a href="https://www.linkedin.com/in/yazminsilva/">
+                    <img width="36" height="36" class="bg-white rounded-ss-lg m-2 p-1 hover:bg-[#afb1b6]" src="images/linkedin.png" alt="LinkedIn YazminSilva">
+                </a>
+                <a href="https://github.com/YazminSilvaO">
+                    <img width="36" height="36" class="bg-white rounded-ss-lg m-2 p-1 hover:bg-[#afb1b6]" src="images/logotipo-grande-de-github.png" alt="GitHub YazminSilvaO">
+                </a>
+                <a href="">
+                 <img width="36" height="36" class="bg-white rounded-ss-lg m-2 p-1 hover:bg-[#afb1b6]" src="images/perfil-personal.png" alt="CV YazminSilva">        
+                </a>
+             </div> 
+            <div>
+              <button class="text-[#0B0F19] font-['Poppins'] font-semibold rounded-full mt-14 mr-3 pt-2 pb-2 pl-9 pr-9 mx-auto bg-[#FACC15]">Experiencia</button>
+              <button class="text-[#0B0F19] font-['Poppins'] font-semibold rounded-full mt-14 pt-2 pb-2 pl-9 pr-9 mx-auto bg-[#FACC15]">Proyectos</button>   
+            </div>
+        </div>
+    </div>
+    <div class="block">
+        <h1 class="text-[#F8FAFC] font-['Poppins'] text-4xl text-center">¡Bienvenido!</h1>
+    </div>
+    <div class="bg-[#1E2230] flex w-[85%] mx-auto mt-14 mb-14 rounded-3xl p-10 gap-8">
+            <img src="images/avatarpie.png" alt="avatar de pie" class="w-[35%] ">
+            <div class="flex flex-col items-center pt-7">
+             <h1 class="text-[#FACC15] font-['Poppins'] text-3xl">ACÉRCA DE MI</h1>
+             <p class="text-[#F8FAFC] font-['Poppins'] text-sm text-center space-x-4 space-y-4 mt-5 mx-auto">Hola, soy Yazmin Silva, desarrolladora Full Stack Java.</p>
+             <p class="text-[#F8FAFC] font-['Poppins'] text-sm text-center space-x-4 space-y-4 mt-5 mx-auto">Durante los últimos 8 años he trabajado implementando soluciones digitales y plataformas de comercio electrónico, colaborando con clientes desde el análisis de requerimientos hasta la entrega y soporte de proyectos.</p>
+             <p class="text-[#F8FAFC] font-['Poppins'] text-sm text-center space-x-4 space-y-4 mt-5 mx-auto">Hoy enfoco esa experiencia en el desarrollo de software, creando aplicaciones Full Stack con Java y tecnologías web. Me apasiona aprender, resolver problemas y construir soluciones que generen un impacto real para las personas y los negocios.</p>
+            
+                <div class="mt-10">
+                    <h1 class="text-[#F8FAFC] font-['Poppins'] text-3xl">FORTALEZAS PROFESIONALES</h1>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 w-full mt-7 ">
+                    <div class="bg-[#FACC15] rounded-md pt-2 pb-2 pr-1 pl-1">
+                        <h4 class="text-center text-[#0B0F19] font-['Poppins'] text-xs font-medium">Resolución de Problemas</h4>
+                    </div>
+                    <div class="bg-[#FACC15] rounded-md pt-2 pb-2 pr-2 pl-2">
+                        <h4 class="text-center text-[#0B0F19] font-['Poppins'] text-xs font-medium">Pensamiento analítico</h4>
+                    </div>
+                    <div class="bg-[#FACC15] rounded-md pt-2 pb-2 pr-2 pl-2">
+                        <h4 class="text-center text-[#0B0F19] font-['Poppins'] text-xs font-medium">Comunicación efectiva</h4>
+                    </div>
+                    <div class="bg-[#FACC15] rounded-md pt-2 pb-2 pr-2 pl-2">
+                        <h4 class="text-center text-[#0B0F19] font-['Poppins'] text-xs font-medium">Trabajo en equipo</h4>
+                    </div>
+                    <div class="bg-[#FACC15] rounded-md pt-2 pb-2 pr-2 pl-2">
+                        <h4 class="text-center text-[#0B0F19] font-['Poppins'] text-xs font-medium">Aprendizaje continuo</h4>
+                    </div>
+                    <div class="bg-[#FACC15] rounded-md pt-2 pb-2 pr-2 pl-2">
+                        <h4 class="text-center text-[#0B0F19] font-['Poppins'] text-xs font-medium">Gestión del tiempo</h4>
+                    </div>
+                    <div class="bg-[#FACC15] rounded-md pt-2 pb-2 pr-2 pl-2">
+                        <h4 class="text-center text-[#0B0F19] font-['Poppins'] text-xs font-medium">Orientación al detalle</h4>
+                    </div>
+                    <div class="bg-[#FACC15] rounded-md pt-2 pb-2 pr-2 pl-2">
+                        <h4 class="text-center text-[#0B0F19] font-['Poppins'] text-xs font-medium">Adaptabilidad</h4>
+                    </div>
 
+                </div>
+            </div>
+    </div>
+        <div class="block">
+            <h1 class="text-[#F8FAFC] font-['Poppins'] text-4xl text-center">MIS PROYECTOS</h1>
+        </div>
+        <div class="w-50% grid grid-cols-2 gap-4 pl-9 pr-9 mt-10">
+            <div class="bg-white flex">
+                <img width="200" height="200" class="rounded-full p-5 bottom-7" src="images/logovexa.png" alt="Hackaton Vexa">
+                <h3 class="text-[#0B0F19] font-['Poppins'] text-center">PROYECTO:</h3> 
+                <P class="text-[#0B0F19] font-['Poppins'] text-center">Hackaton. Landing Page Productos Deportivos "Vexa"</P>
+            </div>
+        </div>
     <!--Banner Bienvenida-->
 
     <!--About me-->

@@ -1,0 +1,17 @@
+@import url('https://googleapis.com');
+
+    /* Configuración nativa de Tailwind v4 usando @theme */
+    @theme {
+      --font-inter: 'Inter', sans-serif;
+    }
+
+  /* Registramos la animación infinita en Tailwind v4 */
+  @theme {
+    --animate-marq: marquee 15s linear infinite;
+  }
+
+  /* El movimiento físico: desplaza el texto de derecha a izquierda */
+  @keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-100%); }
+  }
